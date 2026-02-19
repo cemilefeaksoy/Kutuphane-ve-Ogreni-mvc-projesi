@@ -1,0 +1,26 @@
+<h2>Kitap Ekle</h2>
+
+<form method="post" asp-controller="Kitap" asp-action="Ekle">
+    <div class="mb-3">
+        <label for="Id" class="form-label">İd</label>
+        <input type="text" class="form-control" id="id" name="id">
+    </div>
+    <div class="mb-3">
+        <label for="Ad" class="form-label">Kitap Adı</label>
+        <input type="text" class="form-control" id="ad" name="ad">
+    </div>
+    <div class="mb-3">
+        <label for="Yazar" class="form-label">Yazar</label>
+        <input type="text" class="form-control" id="yazar" name="yazar">
+    </div>
+    <div class="mb-3">
+        <label for="Kategori" class="form-label">Kategori</label>
+        <input type="text" class="form-control" id="kategori" name="kategori">
+    </div>
+    <div class="mb-3">
+        <label for="SayfaSayisi" class="form-label">Sayfa Sayısı</label>
+        <input type="text" class="form-control" id="sayfasayisi" name="sayfasayisi">
+    </div>
+
+    <button type="submit" class="btn btn-primary">Ekle</button>
+</form>

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "kutuphane1/1.0.0": {
+        "runtime": {
+          "kutuphane1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "kutuphane1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

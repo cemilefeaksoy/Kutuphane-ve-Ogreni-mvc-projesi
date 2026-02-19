@@ -1,0 +1,18 @@
+﻿<h2>Ogrenciler</h2>
+<a asp-controller="Ogrenci" asp-action="Ekle" class="btn btn-primary">Ogrenci ekle </a>
+
+<div class="row">
+
+@foreach (var ogrenci in Model)
+{
+    <div class="card col-md-4" style="width: 18rem;">
+  <img src="..." class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">@ogrenci.Ad @ogrenci.Soyad</h5>
+    <p class="card-text">@ogrenci.Yas yaş, @ogrenci.Sinif sınıfı </p>
+    <a href="#" class="btn btn-primary">Düzenle</a>
+    <a class="btn btn-danger" asp-action="Sil" asp-route-id="@ogrenci.Id">Sil</a>
+  </div>
+</div>
+}
+</div>
